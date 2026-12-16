@@ -19,3 +19,6 @@ I'm a first-year Computer Science student (Big Data) at ISAMK, Tunisia.
 ## Notes
 
 I upload my exercises and notes here as I learn.
+## 🏅 Certifications & Badges
+
+- https://www.skills.google/public_profiles/7f1e2640-7eff-45cc-9a5b-12bc0a71227c/badges/30385936
